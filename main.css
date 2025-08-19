@@ -209,3 +209,11 @@ footer { background:var(--dark); color:var(--light); padding:60px 0 20px; }
   50% { transform: scale(1.08); }
   100% { transform: scale(1); }
 }
+.product-card img,
+.product-detail img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
